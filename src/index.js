@@ -4,16 +4,23 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-//02-03-2026
+
+// 31-06-2024 Basic
+import Ac from './React_Playground/Basic_Practce/First/A';
+import ArrowFunctionFirst from './React_Playground/Basic_Practce/Third/ArrowFunctionFirst'; //Dec
+import DefaultVsNamedExportFirst from './React_Playground/Basic_Practce/Fourth/DefaultVsNamedExportFirst';
+import ClassComponentFirst from './React_Playground/Basic_Practce/Fifth/ClassComponentFirst';
+import ClassConstructorFirst from './React_Playground/Basic_Practce/Sixth/ClassConstructorFirst';
+import StateClassCompFirst from './React_Playground/Basic_Practce/Seventh/StateClassCompFirst';
+
+
+//02-03-2026 Component_Data
 import HelloList from './React_Playground/Component_Data/First/HelloList';
 import Homeland from './React_Playground/Component_Data/Second/HomeLand';
-import ParentChildThree from './React_Playground/Component_Data/Third/ParentChild';
-import ParentChildFour from './React_Playground/Component_Data/Four/ParentChild';
+ 
+
+
 import EmployeeEntry from './React_Playground/PropTypes_Ex/EmployeeEntry';
-
-
-// 15-05-2026
-import Ac from './React_Playground/Basic_Practce/Simple/A';
 
 
 // 25-06-2026
@@ -115,7 +122,11 @@ root.render(
     {/* <ConditionalRenderingFirst /> */}
 
 
-    {/* // 15 - 05 -2026 */}
+
+    {/* Component_Data */}
+    {/* 15 - 05 -2026 */}
+
+    
 
     {/* <Homeland /> */}
 
@@ -128,6 +139,22 @@ root.render(
     {/* <HelloList /> */}
 
     {/* <App /> */}
+
+
+    
+    {/* Basic_Practce */}
+    {/* 31 - 06 -2024 */}
+    {/* <StateClassCompFirst /> */}
+
+    {/* <ClassConstructorFirst /> */}
+
+    {/* <ClassComponentFirst /> */}
+
+    {/* <DefaultVsNamedExportFirst /> */}
+
+    {/* <ArrowFunctionFirst /> */}
+
+    {/* <Ac/> */}
 
   </>
 );

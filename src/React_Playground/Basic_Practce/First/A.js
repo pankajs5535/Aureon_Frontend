@@ -1,6 +1,6 @@
 import B from "./B";
 
-function A()
+function Ac()
 {
     var a="Pankaj"
     const p="developer"
@@ -11,4 +11,4 @@ function A()
     )
 }
 
-export default A
+export default Ac

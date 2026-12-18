@@ -1,17 +1,16 @@
 import React from "react";
 
-function B(prop)
-{
-    return(
+function B(prop) {
+    return (
         <>
-         <h4>
+            <h4>
                 Name : {prop.name}
-                  Post : {prop.post}
+                Post : {prop.post}
 
-         </h4>
-        
+            </h4>
+
         </>
     )
 }
- 
+
 export default B;
