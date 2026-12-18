@@ -14,21 +14,28 @@ import ClassConstructorFirst from './React_Playground/Basic_Practce/Sixth/ClassC
 import StateClassCompFirst from './React_Playground/Basic_Practce/Seventh/StateClassCompFirst';
 
 
-//02-03-2026 Component_Data
-import HelloList from './React_Playground/Component_Data/First/HelloList';
+//15-05-2026 Component_Data     
+import HelloList from './React_Playground/Component_Data/First/HelloList'; //Component_Data
 import Homeland from './React_Playground/Component_Data/Second/HomeLand';
- 
+import HelloListPropsFirst from './React_Playground/Component_Data/Third/HelloListPropsFirst';
+import HelloPropsTableFirst from './React_Playground/Component_Data/Fourth/HelloPropsTableFirst';
+import PersonsHouseFirst from './React_Playground/Component_Data/Fifth/PersonsHouseFirst';
+import ClassPropFirst from './React_Playground/Component_Data/Sixth/ClassPropFirst';
+import DestructingCustFirst from './React_Playground/Component_Data/Seventh/DestructingCustFirst';
+import PassMethodParentFirst from './React_Playground/Component_Data/Eighth/PassMethodParentFirst';
+
 
 
 import EmployeeEntry from './React_Playground/PropTypes_Ex/EmployeeEntry';
 
 
-// 25-06-2026
+// 25-06-2026 Conditional_Rendering
 import ConditionalRenderingFirst from './React_Playground/Conditional_Rendering/First/ConditionalRenderingFirst';
 import ConditionalRenderingSecond from './React_Playground/Conditional_Rendering/Second/ConditionalRenderingSecond';
 import ConditionalRenderingThird from './React_Playground/Conditional_Rendering/Third/ConditionalRenderingThird';
 import ConditionalRenderingFour from './React_Playground/Conditional_Rendering/Four/ConditionalRenderingFour';
 import ConditionalRenderingFifth from './React_Playground/Conditional_Rendering/Five/ConditionalRenderingFifth';
+import ConditionalRenderingSixth from './React_Playground/Conditional_Rendering/Six/ConditionalRenderingSixth';
 
 
 // 26-06-2026
@@ -109,7 +116,10 @@ root.render(
     {/* <ListsKeysFirst /> */}
 
 
-    {/* // 25 - 06 -2026 */}
+{   /* Conditional_Rendering */}
+    {/* 25 - 06 -2026 */}
+
+    {/* <ConditionalRenderingSixth /> */}
 
     {/* <ConditionalRenderingFifth /> */}
 
@@ -122,11 +132,19 @@ root.render(
     {/* <ConditionalRenderingFirst /> */}
 
 
-
     {/* Component_Data */}
     {/* 15 - 05 -2026 */}
+    {/* <PassMethodParentFirst /> */}
 
-    
+    {/* <DestructingCustFirst /> */}
+
+    {/* <ClassPropFirst /> */}
+
+    {/* <PersonsHouseFirst /> */}
+
+    {/* <HelloPropsTableFirst /> */}
+
+    {/* <HelloListPropsFirst /> */}
 
     {/* <Homeland /> */}
 
@@ -141,7 +159,7 @@ root.render(
     {/* <App /> */}
 
 
-    
+
     {/* Basic_Practce */}
     {/* 31 - 06 -2024 */}
     {/* <StateClassCompFirst /> */}
