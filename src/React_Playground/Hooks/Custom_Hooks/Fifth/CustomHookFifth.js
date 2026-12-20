@@ -1,0 +1,3 @@
+import { useEffect, useState } from "react";
+function useLocalStorage(key, initialValue) { const [value, setValue] = useState(() => { try { const saved = localStorage.getItem(key); return saved ? JSON.parse(saved) : initialValue; } catch { return initialValue; } }); useEffect(() => { localStorage.setItem(key, JSON.stringify(value)); }, [key, value]); return [value, setValue]; }
+export default function CustomHookFifth() { const [name, setName] = useLocalStorage("hooks-demo-name", "Aarav"); return <section><h2>Custom Hook 05 - useLocalStorage</h2><input value={name} onChange={e => setName(e.target.value)} /><p>Saved in browser storage: {name}</p></section>; }

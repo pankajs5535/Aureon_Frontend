@@ -1,0 +1,2 @@
+import { useRef, useState } from "react";
+export default function UseRefSixth() { const [count, setCount] = useState(0); const previousCount = useRef(0); const increment = () => { previousCount.current = count; setCount(c => c + 1); }; return <section><h2>useRef 06 - Previous Counter Value</h2><p>Current: {count}; previous: {previousCount.current}</p><button onClick={increment}>Increment</button></section>; }

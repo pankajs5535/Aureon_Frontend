@@ -1,0 +1,2 @@
+import { useRef, useState } from "react";
+export default function UseRefEighth() { const [value, setValue] = useState(""); const input = useRef(null); return <section><h2>useRef 08 - Select Text and Clear Field</h2><input ref={input} value={value} onChange={e => setValue(e.target.value)} /><button onClick={() => input.current.select()}>Select text</button><button onClick={() => { setValue(""); input.current.focus(); }}>Clear and focus</button></section>; }

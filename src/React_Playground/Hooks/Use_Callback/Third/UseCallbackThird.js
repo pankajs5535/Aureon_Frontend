@@ -1,0 +1,2 @@
+import { useCallback, useState } from "react";
+export default function UseCallbackThird() { const [items, setItems] = useState(["Packing", "Quality check"]); const [name, setName] = useState(""); const addItem = useCallback(() => { if (name.trim()) setItems(old => [...old, name.trim()]); setName(""); }, [name]); return <section><h2>useCallback 03 - Add Item Handler</h2><input value={name} onChange={e => setName(e.target.value)} /><button onClick={addItem}>Add task</button><ul>{items.map((x, i) => <li key={`${x}-${i}`}>{x}</li>)}</ul></section>; }

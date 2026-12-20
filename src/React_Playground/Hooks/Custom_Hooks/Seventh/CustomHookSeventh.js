@@ -1,0 +1,3 @@
+import { useState } from "react";
+function useForm(initialValues) { const [values, setValues] = useState(initialValues); const handleChange = e => setValues(v => ({ ...v, [e.target.name]: e.target.value })); const reset = () => setValues(initialValues); return { values, handleChange, reset }; }
+export default function CustomHookSeventh() { const { values, handleChange, reset } = useForm({ item: "", quantity: "1" }); return <section><h2>Custom Hook 07 - useForm</h2><input name="item" value={values.item} onChange={handleChange} placeholder="Item" /><input name="quantity" type="number" value={values.quantity} onChange={handleChange} /><p>Preview: {values.item} ({values.quantity})</p><button onClick={reset}>Reset</button></section>; }

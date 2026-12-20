@@ -1,0 +1,2 @@
+import { useMemo, useState } from "react";
+export default function UseMemoFirst() { const [price, setPrice] = useState(100); const [qty, setQty] = useState(2); const total = useMemo(() => price * qty, [price, qty]); return <section><h2>useMemo 01 - Calculate Order Total</h2><label>Price <input type="number" value={price} onChange={e => setPrice(Number(e.target.value))} /></label><label>Quantity <input type="number" value={qty} onChange={e => setQty(Number(e.target.value))} /></label><p>Total: ₹{total}</p></section>; }

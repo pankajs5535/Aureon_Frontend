@@ -1,0 +1,2 @@
+import { useMemo, useState } from "react";
+export default function UseMemoNinth() { const [limit, setLimit] = useState(500); const stock = [{ id: 1, name: "Cartons", qty: 1200 }, { id: 2, name: "Labels", qty: 300 }, { id: 3, name: "Wraps", qty: 750 }]; const lowStock = useMemo(() => stock.filter(x => x.qty < limit), [limit]); return <section><h2>useMemo 09 - Low Stock Report</h2><label>Threshold <input type="number" value={limit} onChange={e => setLimit(Number(e.target.value))} /></label><ul>{lowStock.map(x => <li key={x.id}>{x.name}: {x.qty}</li>)}</ul></section>; }

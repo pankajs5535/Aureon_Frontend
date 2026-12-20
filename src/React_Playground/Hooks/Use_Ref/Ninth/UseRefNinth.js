@@ -1,0 +1,2 @@
+import { useRef, useState } from "react";
+export default function UseRefNinth() { const [logs, setLogs] = useState([]); const sequence = useRef(0); const addLog = label => { sequence.current += 1; setLogs(items => [...items, `${sequence.current}. ${label}`]); }; return <section><h2>useRef 09 - Generate Sequence Numbers</h2><button onClick={() => addLog("Stock received")}>Receive stock</button><button onClick={() => addLog("Order dispatched")}>Dispatch order</button><ol>{logs.map(log => <li key={log}>{log}</li>)}</ol></section>; }

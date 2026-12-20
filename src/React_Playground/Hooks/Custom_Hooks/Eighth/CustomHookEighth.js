@@ -1,0 +1,3 @@
+import { useEffect, useState } from "react";
+function useDebounce(value, delay) { const [debounced, setDebounced] = useState(value); useEffect(() => { const id = setTimeout(() => setDebounced(value), delay); return () => clearTimeout(id); }, [value, delay]); return debounced; }
+export default function CustomHookEighth() { const [query, setQuery] = useState(""); const debounced = useDebounce(query, 500); return <section><h2>Custom Hook 08 - useDebounce</h2><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Type search term" /><p>Typed: {query}</p><p>Debounced value: {debounced || "—"}</p></section>; }

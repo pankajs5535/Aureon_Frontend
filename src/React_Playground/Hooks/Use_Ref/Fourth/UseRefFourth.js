@@ -1,0 +1,2 @@
+import { useEffect, useRef, useState } from "react";
+export default function UseRefFourth() { const [name, setName] = useState(""); const previous = useRef(""); useEffect(() => { previous.current = name; }, [name]); return <section><h2>useRef 04 - Previous Value</h2><input value={name} onChange={e => setName(e.target.value)} placeholder="Type a name" /><p>Current: {name}</p><p>Previous: {previous.current}</p></section>; }

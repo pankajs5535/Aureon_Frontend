@@ -1,0 +1,2 @@
+import { useMemo, useState } from "react";
+export default function UseMemoSecond() { const [query, setQuery] = useState(""); const [items] = useState(["Laptop", "Mouse", "Monitor", "Keyboard", "Printer"]); const filtered = useMemo(() => items.filter(x => x.toLowerCase().includes(query.toLowerCase())), [items, query]); return <section><h2>useMemo 02 - Filter Inventory</h2><input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search item" /><ul>{filtered.map(x => <li key={x}>{x}</li>)}</ul></section>; }

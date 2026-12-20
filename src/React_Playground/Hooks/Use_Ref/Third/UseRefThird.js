@@ -1,0 +1,2 @@
+import { useRef, useState } from "react";
+export default function UseRefThird() { const [seconds, setSeconds] = useState(0); const timer = useRef(null); const start = () => { if (!timer.current) timer.current = setInterval(() => setSeconds(s => s + 1), 1000); }; const stop = () => { clearInterval(timer.current); timer.current = null; }; return <section><h2>useRef 03 - Store Timer ID</h2><p>{seconds}s</p><button onClick={start}>Start</button><button onClick={stop}>Stop</button><button onClick={() => { stop(); setSeconds(0); }}>Reset</button></section>; }

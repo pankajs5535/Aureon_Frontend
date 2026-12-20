@@ -1,0 +1,2 @@
+import { useRef, useState } from "react";
+export default function UseRefFifth() { const [text, setText] = useState(""); const saved = useRef(""); return <section><h2>useRef 05 - Store Last Saved Value</h2><input value={text} onChange={e => setText(e.target.value)} /><button onClick={() => { saved.current = text; }}>Save snapshot</button><p>Saved snapshot: {saved.current || "(none)"}</p></section>; }

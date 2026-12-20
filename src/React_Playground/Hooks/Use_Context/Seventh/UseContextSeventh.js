@@ -1,0 +1,4 @@
+import { createContext, useContext, useEffect, useState } from "react";
+const UsersContext = createContext();
+function UserList() { const { users, loading, error } = useContext(UsersContext); if (loading) return <p>Loading users...</p>; if (error) return <p role="alert">{error}</p>; return <ul>{users.map(u => <li key={u.id}>{u.firstName} {u.lastName}</li>)}</ul>; }
+export default function UseContextSeventh() { const [users, setUsers] = useState([]); const [loading, setLoading] = useState(true); const [error, setError] = useState(""); useEffect(() => { fetch("https://dummyjson.com/users?limit=5").then(r => { if (!r.ok) throw new Error("API request failed"); return r.json(); }).then(d => setUsers(d.users)).catch(e => setError(e.message)).finally(() => setLoading(false)); }, []); return <section><h2>useContext 07 - Share API Data</h2><UsersContext.Provider value={{ users, loading, error }}><UserList /></UsersContext.Provider></section>; }

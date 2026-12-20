@@ -1,0 +1,3 @@
+import { useEffect, useState } from "react";
+function useOnlineStatus() { const [online, setOnline] = useState(navigator.onLine); useEffect(() => { const on = () => setOnline(true); const off = () => setOnline(false); window.addEventListener("online", on); window.addEventListener("offline", off); return () => { window.removeEventListener("online", on); window.removeEventListener("offline", off); }; }, []); return online; }
+export default function CustomHookNinth() { const online = useOnlineStatus(); return <section><h2>Custom Hook 09 - useOnlineStatus</h2><p>{online ? "Connected to the network" : "Offline"}</p></section>; }

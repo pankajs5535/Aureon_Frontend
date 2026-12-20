@@ -1,0 +1,3 @@
+import { memo, useCallback, useState } from "react";
+const StockRow = memo(({ item, onReceive }) => <p>{item.name}: {item.qty} <button onClick={() => onReceive(item.id)}>Receive</button></p>);
+export default function UseCallbackSixth() { const [stock, setStock] = useState([{ id: 1, name: "Boxes", qty: 20 }, { id: 2, name: "Labels", qty: 60 }]); const receive = useCallback(id => setStock(rows => rows.map(x => x.id === id ? { ...x, qty: x.qty + 1 } : x)), []); return <section><h2>useCallback 06 - Memoized List Handler</h2>{stock.map(x => <StockRow key={x.id} item={x} onReceive={receive} />)}</section>; }

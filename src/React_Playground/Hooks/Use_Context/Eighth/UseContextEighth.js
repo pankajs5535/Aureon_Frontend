@@ -1,0 +1,4 @@
+import { createContext, useContext, useState } from "react";
+const WarehouseContext = createContext();
+function StockEditor() { const { stock, adjust } = useContext(WarehouseContext); return <div>{stock.map(x => <p key={x.id}>{x.name}: {x.qty} <button onClick={() => adjust(x.id, 1)}>Receive</button><button onClick={() => adjust(x.id, -1)}>Issue</button></p>)}</div>; }
+export default function UseContextEighth() { const [stock, setStock] = useState([{ id: 1, name: "Cartons", qty: 20 }, { id: 2, name: "Labels", qty: 50 }]); const adjust = (id, amount) => setStock(rows => rows.map(x => x.id === id ? { ...x, qty: Math.max(0, x.qty + amount) } : x)); return <section><h2>useContext 08 - Shared Warehouse Stock</h2><WarehouseContext.Provider value={{ stock, adjust }}><StockEditor /></WarehouseContext.Provider></section>; }

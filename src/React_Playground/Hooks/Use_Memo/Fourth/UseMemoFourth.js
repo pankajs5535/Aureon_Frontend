@@ -1,0 +1,2 @@
+import { useMemo, useState } from "react";
+export default function UseMemoFourth() { const [min, setMin] = useState(100); const data = [{ id: 1, name: "A", amount: 80 }, { id: 2, name: "B", amount: 180 }, { id: 3, name: "C", amount: 250 }]; const result = useMemo(() => data.filter(x => x.amount >= min), [min]); return <section><h2>useMemo 04 - Filter Orders by Amount</h2><input type="number" value={min} onChange={e => setMin(Number(e.target.value))} /><ul>{result.map(x => <li key={x.id}>Order {x.name}: ₹{x.amount}</li>)}</ul></section>; }
